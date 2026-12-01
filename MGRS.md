@@ -8,7 +8,49 @@ MGRS 是从 **Mimi Harness 的真实工程组织与架构演化**中提炼出来
 
 这里按照一项工作从用户入口到实际交付的关系，组织为 **六个部分**。这是理解 Harness 的运行路线，**不是六个必须按顺序执行的服务或新的六级权限架构**。简单请求不必额外启动受管 Worker；权限、事实权威、证据和恢复等治理规则会贯穿需要它们的环节。
 
+### 2026-12-02 · 总体架构视图
+
+```mermaid
+flowchart TB
+    U["用户：目标、授权、修订与接管"]
+    C["原生客户端 / Web / CLI<br/>同一身份、会话与任务"]
+    R["统一应用协议 / Remote<br/>本地 · LAN · P2P · 加密中继"]
+    subgraph Home["Mimi Home · 用户选择的常驻信任域"]
+        T["唯一 T0 = C0<br/>模型可替换，控制权唯一"]
+        K["Core · 唯一业务权威<br/>权限、任务、版本、事件、证据"]
+        I["Identity + 四层记忆<br/>按任务和权限装配上下文"]
+        H["Harness · 协作编排<br/>模型网关 · 能力注册 · 持续委托"]
+        D["权威数据库<br/>文件、索引、凭据分层存储"]
+        T <-->|决策与权威提交| K
+        I --> T
+        T --> H
+        K --> D
+        K --> I
+    end
+    N["Node Fabric · 授权派工"]
+    W["本地设备 / 云电脑 / VPS<br/>独立 Worker、原生工具、沙箱"]
+    E["外部服务 / MCP / Skills / Plugins"]
+    U <--> C
+    C <--> R
+    R <--> K
+    H --> N
+    N <--> W
+    W <--> E
+    W -->|回执、产物、未决效果| K
+    classDef authority fill:#F0E7F3,stroke:#72246C,color:#402044,stroke-width:1.5px
+    classDef execution fill:#E9F2F8,stroke:#4D81A8,color:#213F58
+    class T,K authority
+    class N,W execution
+```
+
+[多端、权限、协作、记忆、GenUI 与持续工作图解](docs/007-architecture-baseline.md)。本图描述 Mimi 目标架构；六部分仍是阅读路线，十六条正式准则仍以 spec/ 为准。存量实现、第三方复用与符合性需另行验证。
+
+<details>
+<summary>此前的 MGRS 0.1 架构图（历史视图）</summary>
+
 ![MGRS 0.1 · 从 Mimi Harness 到治理协议](assets/mgrs-0.1-architecture.jpg)
+
+</details>
 
 <a id="governance"></a>
 <a id="part-1"></a>

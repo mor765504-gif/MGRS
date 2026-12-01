@@ -16,6 +16,7 @@ docs/003-context-and-memory.md
 docs/004-execution-and-evidence.md
 docs/005-review-and-conformance.md
 docs/006-search-strategy.md
+docs/007-architecture-baseline.md
 docs/DECISIONS.md
 docs/FRAMEWORK-INTRO.md
 docs/MIMI-OVERVIEW.md

@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-02 · 总体架构图解与设计意图
+
+- 新增 [总体架构图解](docs/007-architecture-baseline.md)，说明多端连接与同步、权限、异构协作、记忆和身份、能力与 GenUI、持续委托与恢复，将各主题与既有治理条文对应。
+- 首页与 MGRS 主索引补充总体架构图，原架构图作为历史视图保留；导读与发布清单同步。
+- 新增 [D19](docs/DECISIONS.md#d19)，明确受控 T0 模型替换取代 D18 的固定模型策略（单主控、代次围栏与真实回执对账不变），OTA 采用向前修复优先；相关说明和恢复条款同步澄清。
+- 保留六部分、16 条、G01–G14、版本化合同、许可、原始归档与历史证据。此为目标架构及解释更新，不是产品代码变更、实际运行或符合性证明。
+
 ## 2026-11-28 · 统一主控、隔离执行环境、Vault/持续委托与多端呈现边界
 
 - 新增设计决定 [D18](docs/DECISIONS.md#d18)，并同步更新 [第三部分](parts/03-decision-and-orchestration.md#part-3)、[第四部分](parts/04-execution-and-effects.md#part-4)、[第六部分](parts/06-persistence-and-operations.md#part-6) 与 [第十二条](spec/12-web-mac-contract.md#mgrs-12)：
