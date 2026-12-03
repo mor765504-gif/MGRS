@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](01-purpose-and-boundaries.md#mgrs-1) · [下一章](03-invariants.md#mgrs-3)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](01-purpose-and-boundaries.md#mgrs-1) · [下一章](03-invariants.md#mgrs-3)
 
 <a id="mgrs-2"></a>
 

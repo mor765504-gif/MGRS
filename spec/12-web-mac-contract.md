@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](11-host-and-recovery.md#mgrs-11) · [下一章](13-reliability-and-promotion.md#mgrs-13)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](11-host-and-recovery.md#mgrs-11) · [下一章](13-reliability-and-promotion.md#mgrs-13)
 
 <a id="mgrs-12"></a>
 

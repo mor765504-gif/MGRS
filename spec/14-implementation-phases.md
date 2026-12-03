@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](13-reliability-and-promotion.md#mgrs-13) · [下一章](15-conflict-and-change-control.md#mgrs-15)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](13-reliability-and-promotion.md#mgrs-13) · [下一章](15-conflict-and-change-control.md#mgrs-15)
 
 <a id="mgrs-14"></a>
 

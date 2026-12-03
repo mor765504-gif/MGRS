@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](09-persona.md#mgrs-9) · [下一章](11-host-and-recovery.md#mgrs-11)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](09-persona.md#mgrs-9) · [下一章](11-host-and-recovery.md#mgrs-11)
 
 <a id="mgrs-10"></a>
 

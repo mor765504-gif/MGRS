@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [下一章](02-governance-planes.md#mgrs-2)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [下一章](02-governance-planes.md#mgrs-2)
 
 <a id="mgrs-1"></a>
 

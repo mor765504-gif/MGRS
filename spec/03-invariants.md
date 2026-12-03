@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](02-governance-planes.md#mgrs-2) · [下一章](04-context-envelope.md#mgrs-4)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](02-governance-planes.md#mgrs-2) · [下一章](04-context-envelope.md#mgrs-4)
 
 <a id="mgrs-3"></a>
 

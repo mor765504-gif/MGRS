@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](14-implementation-phases.md#mgrs-14) · [下一章](16-capabilities-and-gaps.md#mgrs-16)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](14-implementation-phases.md#mgrs-14) · [下一章](16-capabilities-and-gaps.md#mgrs-16)
 
 <a id="mgrs-15"></a>
 

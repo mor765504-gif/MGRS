@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](05-task-result-capsule.md#mgrs-5) · [下一章](07-tools-and-effects.md#mgrs-7)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](05-task-result-capsule.md#mgrs-5) · [下一章](07-tools-and-effects.md#mgrs-7)
 
 <a id="mgrs-6"></a>
 

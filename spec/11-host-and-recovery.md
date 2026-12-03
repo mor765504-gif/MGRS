@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](10-profile-cache-isolation.md#mgrs-10) · [下一章](12-web-mac-contract.md#mgrs-12)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](10-profile-cache-isolation.md#mgrs-10) · [下一章](12-web-mac-contract.md#mgrs-12)
 
 <a id="mgrs-11"></a>
 

@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](06-task-discipline.md#mgrs-6) · [下一章](08-skill-lifecycle.md#mgrs-8)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](06-task-discipline.md#mgrs-6) · [下一章](08-skill-lifecycle.md#mgrs-8)
 
 <a id="mgrs-7"></a>
 
