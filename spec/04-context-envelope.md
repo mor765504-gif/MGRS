@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](03-invariants.md#mgrs-3) · [下一章](05-task-result-capsule.md#mgrs-5)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](03-invariants.md#mgrs-3) · [下一章](05-task-result-capsule.md#mgrs-5)
 
 <a id="mgrs-4"></a>
 
@@ -61,6 +61,6 @@
 
 同一逻辑轮内复用装配缓存时，核对主体、账户、Profile、会话、授权代次、查询摘要、任务修订、相关 scope 版本、Persona 与 Skill 清单摘要、投影策略版本及有效期。用户修订要求、关键依赖结果更新、授权撤回或到期时，重新装配受影响内容。一次读取只更新使用记录，Core 事实版本由真实事实变化推进。
 
-Hermes 原生 `ContextCompressor` 管理历史和窗口，保留消息与工具回报的配对及原会话回查路径。`mimi_tavern` 装配 Persona 版本与场景；Skill 清单同步接纳第六部分回流的、当前授权域内有效的**普通 Skill（Native Skill）**与经 P6 批准的**受管 Skill（Managed Skill）**摘要（记录于 `sources.skills_manifest_digest`），模型仅在判断适用时按需加载批准/当前版本的正文，绝不因摘要可见而越权装配或自动授予工具执行权限。受管输入通过 `request_included` 和 `step_observed` 分别记录实际请求包含和关联响应。若请求中只有材料引用，确认阅读原件还需对应的读取依据。
+Hermes 原生 `ContextCompressor` 管理历史和窗口，保留消息与工具回报的配对及原会话回查路径。`mimi_tavern` 装配 Persona 版本与场景；Skill 清单通过同一装配边界承接第六部分回流的、当前授权域内有效的**普通 Skill（Native Skill）**与经 `P6` 批准的**受管 Skill（Managed Skill）**摘要（摘要指纹记入 `sources.skills_manifest_digest`）。模型先检索摘要、仅在判定适用时按需加载对应版本正文（`SKILL.md`），任一 Skill 更新、停用、隔离或吊销均使 `skills_manifest_digest` 变化并失效既有装配缓存；且**方法进入上下文绝不衍生工具或文件执行授权**。受管输入通过 `request_included` 和 `step_observed` 分别记录实际请求包含和关联响应。若请求中只有材料引用，确认阅读原件还需对应的读取依据。
 
 冷启动时先核验当前身份与授权，恢复原会话、任务及未决操作，再从有效快照和原件引用重建本轮输入。对外可读的 `memory.md` 或 `context.json` 提供带版本与来源的只读视图。人工修订长期事实经 Core 的受权更新或撤回接口核对预期版本（CAS）。

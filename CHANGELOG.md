@@ -1,5 +1,14 @@
 # 变更记录
 
+## 2026-12-04 · MGRS 0.2：升级第八条，打通持续学习闭环与两类 Skill 分层治理
+
+- 将 [第八条](spec/08-skill-lifecycle.md#mgrs-8) 从《经验沉淀与 Skill 生命周期》升级为《持续学习、经验复用与 Skill 生命周期》，并将原三小节扩展为六小节（`8.1–8.6`）：
+  - 确立运行时在用户学习与存储授权范围内自主从真实任务轨迹、`ResultCapsule`、产物验收与用户纠正中提炼、创建、更新、合并或放弃方法的能力规范（不以逐次发出学习指令为前提）；
+  - 收敛 [Q06](docs/OPEN-QUESTIONS.md#q06) 并新增 [D19](docs/DECISIONS.md#d19)：明确采用 **普通 Skill（Native Skill，继承 Hermes 原生机制在本地授权域内自动封装、更新、备份与复用）** 与 **受管 Skill（Managed Skill，沿用 P6 正式验证、审批、跨 Profile 分发、不可变版本与撤回）** 分层治理，脚本与工具调用一律保持 `E0–E3` 效果分级与当前授权核验；
+  - 将第六部分沉淀的方法回流至第二部分 [ContextEnvelope](spec/04-context-envelope.md#mgrs-4) 上下文装配（[第二部分](parts/02-context-and-request.md#part-2)、[第四部分](parts/04-execution-and-effects.md#part-4)、[第五条 5.4](spec/05-task-result-capsule.md#mgrs-5)、[第六部分](parts/06-persistence-and-operations.md#part-6)、[MGRS 0.2 主索引](MGRS.md)）；
+  - 在 [第十三条](spec/13-reliability-and-promotion.md#mgrs-13) 增设跨任务学习与复用收益三方对照评测规范（原生 Hermes vs 关闭学习闭环 vs 开启学习闭环，在新会话非完全相同迁移任务上考察任务成功率、复用命中率、重复错误率、Token 消耗、工具调用次数与人工干预次数六项指标，不以生成 Skill 数量论能力）。
+- 严格保留原有六部分结构、十六条章节编号、十四条核心治理公理（`G01–G14`，[第三条](spec/03-invariants.md#mgrs-3) 零修改）、Hermes 唯一运行底座与 Core 唯一权威账本定位（不增第二学习引擎、平行记忆库或超级管理 Agent）；按 [D11](docs/DECISIONS.md) 与 [D19](docs/DECISIONS.md#d19) 区分规范设计决定与秘秘工程侧实跑验收。
+
 ## 2026-11-28 · 统一主控、隔离执行环境、Vault/持续委托与多端呈现边界
 
 - 新增设计决定 [D18](docs/DECISIONS.md#d18)，并同步更新 [第三部分](parts/03-decision-and-orchestration.md#part-3)、[第四部分](parts/04-execution-and-effects.md#part-4)、[第六部分](parts/06-persistence-and-operations.md#part-6) 与 [第十二条](spec/12-web-mac-contract.md#mgrs-12)：
