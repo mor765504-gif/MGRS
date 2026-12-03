@@ -30,7 +30,7 @@ MGRS 是从 **Mimi Harness 的真实工程组织与架构演化**中提炼出来
 
 [打开独立说明：上下文与请求装配](parts/02-context-and-request.md#part-2)
 
-从 Core 事实、Persona、Hermes 会话、任务状态、Skill 和原件引用中选取本轮授权材料。ContextEnvelope 用于描述请求与来源，必须区分保存、选中、真正进入最终模型请求及其语义使用。
+从 Core 事实、Persona、Hermes 会话、任务状态、第六部分回流的学得 Skill 与原件引用中选取本轮授权材料。ContextEnvelope 用于描述请求与来源，必须区分保存、选中、真正进入最终模型请求及其语义使用。
 
 关联条文：[ContextEnvelope](spec/04-context-envelope.md#mgrs-4) · [Persona](spec/09-persona.md#mgrs-9) · [Profile / Cache](spec/10-profile-cache-isolation.md#mgrs-10)
 
@@ -55,7 +55,7 @@ MGRS 是从 **Mimi Harness 的真实工程组织与架构演化**中提炼出来
 
 Hermes 驱动原生执行循环，搜索策略和 Skill 提供方法。原生工具、MCP、API、CLI 和 GUI 都可以承接实际操作。宿主按目标与效果核验授权，支付和关键不可逆事务的最终步骤由用户本人完成。
 
-关联条文：[工具与效果](spec/07-tools-and-effects.md#mgrs-7) · [Skill 生命周期](spec/08-skill-lifecycle.md#mgrs-8) · [恢复约束](spec/11-host-and-recovery.md#mgrs-11)
+关联条文：[工具与效果](spec/07-tools-and-effects.md#mgrs-7) · [持续学习与 Skill 生命周期](spec/08-skill-lifecycle.md#mgrs-8) · [恢复约束](spec/11-host-and-recovery.md#mgrs-11)
 
 <a id="part-5"></a>
 <a id="mgrs-12"></a>
@@ -76,7 +76,7 @@ ResultCapsule 关联结论、证据引用、任务及要求版本；分别核对
 
 [打开独立说明：持续工作与运行治理](parts/06-persistence-and-operations.md#part-6)
 
-有效委托在用户离开后仍能按条件推进：已有合同支持直接执行，C0 负责持续决定工作价值、方法与组织方式。有限目标按完整委托的当前必要要求和验收依据收敛；局部等待不冻结无依赖的就绪工作，部分结果不自动成为完整交付。后台观察进入受控记忆，程序性经验可以形成可复用的 Skill。Core、Hermes 会话、SessionDB 与持久工作环境共同维持状态延续，断线、重启和跨宿主迁移则需保留当前授权、真实结果与未决效果。
+有效委托在用户离开后仍能按条件推进：已有合同支持直接执行，C0 负责持续决定工作价值、方法与组织方式。有限目标按完整委托的当前必要要求和验收依据收敛；局部等待不冻结无依赖的就绪工作，部分结果不自动成为完整交付。后台观察进入受控记忆，程序性经验在本地学习域内按需沉淀并更新为可复用的普通 Skill，跨域分发与正式版本进入受管 Skill 流程，并回流至第二部分上下文装配持续改善后续任务。Core、Hermes 会话、SessionDB 与持久工作环境共同维持状态延续，断线、重启和跨宿主迁移则需保留当前授权、真实结果与未决效果。
 
 关联条文：[状态延续与恢复对账](spec/11-host-and-recovery.md#mgrs-11) · [持续工作度量与晋级](spec/13-reliability-and-promotion.md#mgrs-13) · [渐进演化与实施分期](spec/14-implementation-phases.md#mgrs-14) · [工程证据与历史基线](spec/16-capabilities-and-gaps.md#mgrs-16)
 
