@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="968" viewBox="0 0 680 968" role="img" aria-labelledby="title description">
+  <title id="title">MGRS 0.2：持续执行与经验回流</title>
+  <desc id="description">六个架构部分从用户授权到持续工作，展示普通 Skill 与受管 Skill 从第六部分回流至第二部分 ContextEnvelope。学习不会新增执行授权。主路线是架构阅读顺序，不是固定执行流水线。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#94a3b8"/></marker>
+    <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#b39aff"/></marker>
+  </defs>
+  <rect width="680" height="968" rx="20" fill="#11151e"/>
+  <rect x="1" y="1" width="678" height="966" rx="19" fill="none" stroke="#31394b" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif">
+    <text x="32" y="49" font-size="34" font-weight="700" fill="#f4f5fb">MGRS 0.2</text>
+    <text x="32" y="82" font-size="24" font-weight="500" fill="#c6b7ff">持续执行与经验回流</text>
+    <g fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-linecap="round" marker-end="url(#arrow)">
+      <path d="M274 192 V216"/>
+      <path d="M274 300 V324"/>
+      <path d="M274 408 V432"/>
+      <path d="M274 516 V540"/>
+      <path d="M274 624 V648"/>
+    </g>
+    <g fill="none" stroke="#b39aff" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6" marker-end="url(#return)">
+      <path d="M274 732 V766"/>
+      <path d="M522 830 H612 V259 H522"/>
+    </g>
+    <g>
+      <rect x="26" y="110" width="496" height="82" rx="13" fill="#1b2230" stroke="#3d485e" stroke-width="1.7"/>
+      <rect x="42" y="128" width="48" height="46" rx="10" fill="#342b51"/>
+      <text x="66" y="158" font-size="23" font-weight="700" fill="#d8caff" text-anchor="middle">01</text>
+      <text x="108" y="144" font-size="26" font-weight="600" fill="#f4f5fb">用户入口与授权</text>
+      <text x="108" y="172" font-size="20" fill="#b9c3d6">目标 · Profile · Grant</text>
+    </g>
+    <g>
+      <rect x="26" y="218" width="496" height="82" rx="13" fill="#23243c" stroke="#9073dc" stroke-width="1.7"/>
+      <rect x="42" y="236" width="48" height="46" rx="10" fill="#342b51"/>
+      <text x="66" y="266" font-size="23" font-weight="700" fill="#d8caff" text-anchor="middle">02</text>
+      <text x="108" y="252" font-size="26" font-weight="600" fill="#f4f5fb">上下文与请求装配</text>
+      <text x="108" y="280" font-size="20" fill="#b9c3d6">Core · Persona · ContextEnvelope</text>
+    </g>
+    <g>
+      <rect x="26" y="326" width="496" height="82" rx="13" fill="#1b2230" stroke="#3d485e" stroke-width="1.7"/>
+      <rect x="42" y="344" width="48" height="46" rx="10" fill="#342b51"/>
+      <text x="66" y="374" font-size="23" font-weight="700" fill="#d8caff" text-anchor="middle">03</text>
+      <text x="108" y="360" font-size="26" font-weight="600" fill="#f4f5fb">决策、规划与协作编排</text>
+      <text x="108" y="388" font-size="20" fill="#b9c3d6">C0 · Task · Worker</text>
+    </g>
+    <g>
+      <rect x="26" y="434" width="496" height="82" rx="13" fill="#1b2230" stroke="#3d485e" stroke-width="1.7"/>
+      <rect x="42" y="452" width="48" height="46" rx="10" fill="#342b51"/>
+      <text x="66" y="482" font-size="23" font-weight="700" fill="#d8caff" text-anchor="middle">04</text>
+      <text x="108" y="468" font-size="26" font-weight="600" fill="#f4f5fb">执行与外部效果</text>
+      <text x="108" y="496" font-size="20" fill="#b9c3d6">Hermes · MCP · E0–E3</text>
+    </g>
+    <g>
+      <rect x="26" y="542" width="496" height="82" rx="13" fill="#1b2230" stroke="#3d485e" stroke-width="1.7"/>
+      <rect x="42" y="560" width="48" height="46" rx="10" fill="#342b51"/>
+      <text x="66" y="590" font-size="23" font-weight="700" fill="#d8caff" text-anchor="middle">05</text>
+      <text x="108" y="576" font-size="26" font-weight="600" fill="#f4f5fb">成果交接、验收与交付</text>
+      <text x="108" y="604" font-size="20" fill="#b9c3d6">ResultCapsule · 证据与验收</text>
+    </g>
+    <g>
+      <rect x="26" y="650" width="496" height="82" rx="13" fill="#23243c" stroke="#9073dc" stroke-width="1.7"/>
+      <rect x="42" y="668" width="48" height="46" rx="10" fill="#342b51"/>
+      <text x="66" y="698" font-size="23" font-weight="700" fill="#d8caff" text-anchor="middle">06</text>
+      <text x="108" y="684" font-size="26" font-weight="600" fill="#f4f5fb">持续工作、观察与经验沉淀</text>
+      <text x="108" y="712" font-size="20" fill="#b9c3d6">恢复对账 · 真实结果与纠正</text>
+    </g>
+    <rect x="566" y="469" width="92" height="42" rx="21" fill="#28213c" stroke="#9073dc" stroke-width="1.5"/>
+    <text x="612" y="497" font-size="22" font-weight="600" fill="#d8caff" text-anchor="middle">回流</text>
+    <g>
+      <rect x="26" y="766" width="496" height="136" rx="14" fill="#262039" stroke="#a78bfa" stroke-width="1.8"/>
+      <text x="46" y="797" font-size="25" font-weight="650" fill="#e2d8ff">持续学习 · Skill 分层治理</text>
+      <rect x="46" y="811" width="218" height="36" rx="8" fill="#393051"/>
+      <rect x="280" y="811" width="222" height="36" rx="8" fill="#393051"/>
+      <text x="155" y="835" font-size="20" text-anchor="middle" fill="#e5ddfa">普通 Skill · 本域</text>
+      <text x="391" y="835" font-size="20" text-anchor="middle" fill="#e5ddfa">受管 Skill · P6</text>
+      <text x="46" y="880" font-size="21" fill="#e2d8ff">回流至 ContextEnvelope · 不新增授权</text>
+    </g>
+    <text x="32" y="938" font-size="20" fill="#b9c3d6">治理贯穿全过程；图示并非固定执行顺序。</text>
+  </g>
+</svg>
