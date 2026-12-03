@@ -76,7 +76,7 @@ ResultCapsule 关联结论、证据引用、任务及要求版本；分别核对
 
 [打开独立说明：持续工作与运行治理](parts/06-persistence-and-operations.md#part-6)
 
-有效委托在用户离开后仍能按条件推进：已有合同支持直接执行，C0 负责持续决定工作价值、方法与组织方式；后台观察进入受控记忆，程序性经验可以形成可复用的 Skill。Core、Hermes 会话、SessionDB 与持久工作环境共同维持状态延续，断线、重启和跨宿主迁移则需保留当前授权、真实结果与未决效果。
+有效委托在用户离开后仍能按条件推进：已有合同支持直接执行，C0 负责持续决定工作价值、方法与组织方式。有限目标按完整委托的当前必要要求和验收依据收敛；局部等待不冻结无依赖的就绪工作，部分结果不自动成为完整交付。后台观察进入受控记忆，程序性经验可以形成可复用的 Skill。Core、Hermes 会话、SessionDB 与持久工作环境共同维持状态延续，断线、重启和跨宿主迁移则需保留当前授权、真实结果与未决效果。
 
 关联条文：[状态延续与恢复对账](spec/11-host-and-recovery.md#mgrs-11) · [持续工作度量与晋级](spec/13-reliability-and-promotion.md#mgrs-13) · [渐进演化与实施分期](spec/14-implementation-phases.md#mgrs-14) · [工程证据与历史基线](spec/16-capabilities-and-gaps.md#mgrs-16)
 
