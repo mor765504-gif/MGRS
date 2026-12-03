@@ -24,4 +24,26 @@
 
 [阅读指南：先谈原则，再谈实现](docs/README.md) · [我为什么做秘秘](docs/MIMI-OVERVIEW.md) · [MGRS 的设计想法](docs/000-philosophy.md) · [还想一起讨论的问题](docs/OPEN-QUESTIONS.md) · [六部分架构与治理索引](MGRS.md) · [十六条治理准则](spec/01-purpose-and-boundaries.md#mgrs-1)
 
+## 从治理原则到完整架构
+
+这次我把秘秘的多设备、模型接入、记忆、工坊、工具、GenUI 与持续工作重新放到同一套架构下。这并没有改变 MGRS 最初想讨论的事情：用户交代的工作怎样跨设备、跨模型、跨时间仍然受同一份有效委托约束。
+
+```mermaid
+flowchart TB
+    U["用户：目标、授权与接管"] --> C["手机 / 电脑 / Web / CLI"]
+    C <--> R["统一协议 · Remote"]
+    R <--> H["Mimi Home · 唯一 Core / T0"]
+    H --- I["四层记忆 · Persona · 任务 · 权限"]
+    H --> W["本地设备 / 云电脑 / VPS · Worker"]
+    W -->|成果与真实回执| H
+    H --> G["跨端交付 · GenUI"]
+    G --> C
+    classDef core fill:#F0E7F3,stroke:#72246C,color:#402044
+    class H core
+```
+
+[完整架构图解](docs/007-architecture-baseline.md) · [设计决定 D19](docs/DECISIONS.md#d19)
+
+这些图描述 Mimi 的目标架构，不新增治理条文，也不代表产品已完成验收。六部分和十六条治理准则保持原有结构。
+
 MGRS 0.1 是秘秘的专有治理框架草案，公开供讨论和修订。规范文本按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权，可复制、翻译、改编与再分发，条件为署名；许可证全文见 [LICENSE](LICENSE)。[项目定位与许可](NOTICE.md)
