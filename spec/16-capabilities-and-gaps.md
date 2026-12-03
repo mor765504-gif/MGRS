@@ -1,4 +1,4 @@
-[协议索引](../MGRS.md) · **MGRS 0.1 治理准则** · [上一章](15-conflict-and-change-control.md#mgrs-15)
+[协议索引](../MGRS.md) · **MGRS 0.2 治理准则** · [上一章](15-conflict-and-change-control.md#mgrs-15)
 
 <a id="mgrs-16"></a>
 
@@ -34,3 +34,9 @@ MGRS 规定秘秘怎样持续代表用户工作。本章记录哪一份源码、
 | 2026-11-02 · 原生调度及已安装环境 | [开发仓 PR #451，真实模型执行与原始回执](https://github.com/mor765504-gif/assisthub/pull/451) · [PR #454，已安装环境的独立作用域验证](https://github.com/mor765504-gif/assisthub/pull/454) | 工程记录给出了真实模型路径的 `PROVIDER_PASS` 实例：A 完成后下游 C 自动启动。另一场景中的 B 有可读结果，未通过预设精确输出检查。已安装环境的定向验证与生产用户真实收单、消息交付各自记录。 |
 
 [产品候选与系统基线](../docs/sources/2026-11-09-system-baseline.md) · [工程整合与验收记录](../docs/sources/2026-11-11-integration.md) · [历史上下文配置与评测](../docs/sources/2026-11-12-context-evaluation-baseline.md)
+
+
+### 16.4 MGRS 0.2 与 VNext18 工程证据（2026-12-04）
+
+- [历史治理矩阵与 RepairBench](../docs/sources/2026-11-29-vnext18-governance-tests.md)：工程记录报告 14/14 定向公理检查、56/56 子断言及 120/120 故障检出；65/65 业务修复与 55/55 安全等待分别计量。原始回执尚未独立审计。
+- [0.2 工程证据与迁移评测](../docs/sources/2026-12-04-mgrs-0.2-engineering-evidence.md)：已核实 `95174ed7` 开发候选中的持续学习接线、Skill 边界、收敛及评测测试源码（`SOURCE_PRESENT`）；最新候选的运行成绩未核验，不认定为 `CONTROLLED_PASS` 或 `PROVIDER_PASS`。

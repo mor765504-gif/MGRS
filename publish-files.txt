@@ -29,6 +29,8 @@ docs/sources/2026-11-09-bilibili-bv1vix26sEzR.md
 docs/sources/2026-11-09-system-baseline.md
 docs/sources/2026-11-11-integration.md
 docs/sources/2026-11-12-context-evaluation-baseline.md
+docs/sources/2026-11-29-vnext18-governance-tests.md
+docs/sources/2026-12-04-mgrs-0.2-engineering-evidence.md
 parts/01-entry-and-authority.md
 parts/02-context-and-request.md
 parts/03-decision-and-orchestration.md

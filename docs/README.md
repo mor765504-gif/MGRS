@@ -40,3 +40,8 @@ MGRS 讨论的是这些产品治理原则及其可以检验的协作约定，**�
 ## 延伸材料
 
 [六部分主索引](../MGRS.md) · [十六条治理准则目录](reference/mgrs-0.1-technical.md) · [原始研究与出处](PROVENANCE.md) · [变更记录](../CHANGELOG.md)
+
+
+## 工程证据与版本演进
+
+[0.2 持续学习、收敛与评测证据](sources/2026-12-04-mgrs-0.2-engineering-evidence.md) · [治理矩阵与 RepairBench 历史实测](sources/2026-11-29-vnext18-governance-tests.md)。历史候选、当前源码和真实模型运行结果分别记录。

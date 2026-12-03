@@ -7,7 +7,13 @@
   - 收敛 [Q06](docs/OPEN-QUESTIONS.md#q06) 并新增 [D19](docs/DECISIONS.md#d19)：明确采用 **普通 Skill（Native Skill，继承 Hermes 原生机制在本地授权域内自动封装、更新、备份与复用）** 与 **受管 Skill（Managed Skill，沿用 P6 正式验证、审批、跨 Profile 分发、不可变版本与撤回）** 分层治理，脚本与工具调用一律保持 `E0–E3` 效果分级与当前授权核验；
   - 将第六部分沉淀的方法回流至第二部分 [ContextEnvelope](spec/04-context-envelope.md#mgrs-4) 上下文装配（[第二部分](parts/02-context-and-request.md#part-2)、[第四部分](parts/04-execution-and-effects.md#part-4)、[第五条 5.4](spec/05-task-result-capsule.md#mgrs-5)、[第六部分](parts/06-persistence-and-operations.md#part-6)、[MGRS 0.2 主索引](MGRS.md)）；
   - 在 [第十三条](spec/13-reliability-and-promotion.md#mgrs-13) 增设跨任务学习与复用收益三方对照评测规范（原生 Hermes vs 关闭学习闭环 vs 开启学习闭环，在新会话非完全相同迁移任务上考察任务成功率、复用命中率、重复错误率、Token 消耗、工具调用次数与人工干预次数六项指标，不以生成 Skill 数量论能力）。
-- 严格保留原有六部分结构、十六条章节编号、十四条核心治理公理（`G01–G14`，[第三条](spec/03-invariants.md#mgrs-3) 零修改）、Hermes 唯一运行底座与 Core 唯一权威账本定位（不增第二学习引擎、平行记忆库或超级管理 Agent）；按 [D11](docs/DECISIONS.md) 与 [D19](docs/DECISIONS.md#d19) 区分规范设计决定与秘秘工程侧实跑验收。
+- 严格保留原有六部分结构、十六条章节编号、十四条核心治理公理（`G01–G14`，[第三条](spec/03-invariants.md#mgrs-3) 相对 12 月 3 日基线的公理正文不变）、Hermes 唯一运行底座与 Core 唯一权威账本定位（不增第二学习引擎、平行记忆库或超级管理 Agent）；按 [D11](docs/DECISIONS.md) 与 [D19](docs/DECISIONS.md#d19) 区分规范设计决定与秘秘工程侧实跑验收。
+
+- 对齐现行章节的版本导航；附上 [0.2 工程证据与迁移评测](docs/sources/2026-12-04-mgrs-0.2-engineering-evidence.md)及 [历史治理矩阵与 RepairBench](docs/sources/2026-11-29-vnext18-governance-tests.md)。历史受控结果与 0.2 源码证据分列，未取得的实测指标不填成绩。
+
+## 2026-12-03 · 完整委托收敛与有限目标终止
+
+- [PR #13](https://github.com/mor765504-gif/MGRS/pull/13) 已合并，补充完整委托的必要要求分母、最终验收与局部阻塞边界，并更新 G03/G14、第六条和第十三条；保留原有编号和单一任务权威。
 
 ## 2026-11-28 · 统一主控、隔离执行环境、Vault/持续委托与多端呈现边界
 

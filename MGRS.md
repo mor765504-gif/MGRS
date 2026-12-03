@@ -8,7 +8,9 @@ MGRS 是从 **Mimi Harness 的真实工程组织与架构演化**中提炼出来
 
 这里按照一项工作从用户入口到实际交付的关系，组织为 **六个部分**。这是理解 Harness 的运行路线，**不是六个必须按顺序执行的服务或新的六级权限架构**。简单请求不必额外启动受管 Worker；权限、事实权威、证据和恢复等治理规则会贯穿需要它们的环节。
 
-![MGRS 0.1 · 从 Mimi Harness 到治理协议](assets/mgrs-0.1-architecture.jpg)
+![MGRS 0.1 历史架构图](assets/mgrs-0.1-architecture.jpg)
+
+上图保留 0.1 的历史架构基线；下图说明 0.2 的经验回流增量。
 
 ```mermaid
 flowchart LR
@@ -95,5 +97,7 @@ ResultCapsule 关联结论、证据引用、任务及要求版本；分别核对
 **六部分解释 Mimi Harness 如何运转并持续学习。十六条治理准则写明，同一项工作跨组件、跨设备或更换实现时，各方仍要遵守哪些约定。** 正式条文以 `spec/` 为准，其中第三条列出 G01 至 G14，第十六条按日期记录工程依据。每条均保留独立地址。[十六条逐条目录](docs/reference/mgrs-0.1-technical.md)
 
 [从真实问题理解设计](docs/FRAMEWORK-INTRO.md) · [专题导读](docs/README.md) · [产品哲学](docs/MIMI-OVERVIEW.md) · [设计决定](docs/DECISIONS.md) · [开放问题](docs/OPEN-QUESTIONS.md) · [研究与版本](docs/PROVENANCE.md) · [参与共创](CONTRIBUTING.md)
+
+[0.2 工程证据与迁移评测](docs/sources/2026-12-04-mgrs-0.2-engineering-evidence.md) · [历史治理矩阵与 RepairBench](docs/sources/2026-11-29-vnext18-governance-tests.md)
 
 MGRS 0.2 是公开讨论中的治理框架演进草案，文档修订及设计决定更新不等于 Mimi Harness 工程接线或实跑验收完成。规范文本按 [CC BY 4.0](LICENSE) 授权，范围见[许可说明](NOTICE.md)。
